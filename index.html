@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Perfect Blend – Ganeshan & Annalaxmi</title>
+<meta property="og:title" content="A Perfect Blend – Ganeshan & Annalaxmi">
+<meta property="og:description" content="Wedding invitation · Friday, 12 February 2027 · Chennai">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{--esp:#38231C;--dark:#241713;--car:#A66B3F;--gold:#C5A36B;--cream:#F4E8D2;--ivory:#FFF8ED;--mar:#641A24;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--dark);color:var(--cream);font:500 1.25rem/1.5 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+section{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:4rem 1.25rem 7rem;overflow:hidden;background:radial-gradient(circle at 50% 20%,#5a382a,var(--dark) 75%)}
+.temple{background:linear-gradient(#2b1118,var(--mar) 45%,#b0683a)}
+.cream{background:var(--ivory);color:var(--esp)}
+.eve{background:radial-gradient(circle at 50% 0,#8a5a2e,#2a1015 70%)}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.25}
+h1{font-size:clamp(2.4rem,11vw,4.5rem);color:var(--gold)}
+h2{font-size:clamp(1.6rem,7vw,2.6rem)}
+h3{font-size:1.2rem;color:var(--car)}
+.names{font-family:Marcellus,serif;font-size:clamp(2rem,9vw,3.6rem);color:var(--gold);line-height:1.2;text-shadow:0 0 24px #c5a36b66}
+.cream .names,.cream h2{color:var(--mar)}
+section>*{opacity:0;transform:translateY(14px);transition:opacity 1.2s,transform 1.2s}
+section.in>*{opacity:1;transform:none}
+section.in>:nth-child(2){transition-delay:.5s}section.in>:nth-child(3){transition-delay:1s}section.in>:nth-child(4){transition-delay:1.5s}section.in>:nth-child(5){transition-delay:2s}section.in>:nth-child(n+6){transition-delay:2.5s}
+.frame{border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;border-radius:200px 200px 8px 8px;padding:2.5rem 1.25rem 1.5rem;width:min(92%,420px)}
+.btn{display:inline-block;min-height:52px;padding:.85rem 1.6rem;border:1px solid var(--gold);border-radius:40px;background:linear-gradient(110deg,#a98645,#e6cd96,#a98645) 0/200%;color:var(--dark);font:600 1.1rem "Cormorant Garamond",serif;text-decoration:none;cursor:pointer;animation:shim 4s linear infinite}
+@keyframes shim{to{background-position:200% 0}}
+svg{max-width:100%;height:auto}
+.scene{width:min(100%,360px)}
+.steam{fill:none;stroke:var(--cream);stroke-width:2.5;stroke-linecap:round;opacity:.75;stroke-dasharray:400;animation:draw 6s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:400;opacity:0}20%{opacity:.8}65%,85%{stroke-dashoffset:0;opacity:.8}100%{stroke-dashoffset:0;opacity:0}}
+.pour{stroke:#8a5230;stroke-width:6;stroke-dasharray:14 3;animation:pour .5s linear infinite}
+@keyframes pour{to{stroke-dashoffset:-17}}
+.line{opacity:0;animation:fade 1.5s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.photo{width:min(84vw,360px);aspect-ratio:4/5;border:8px ridge var(--gold);border-radius:180px 180px 6px 6px;overflow:hidden;display:grid;place-items:center;box-shadow:0 0 50px #c5a36b55;background:var(--esp)}
+.photo img{width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.08)}}
+.count{display:flex;gap:.5rem}.count[hidden]{display:none}
+.count div{border:1px solid var(--gold);border-radius:40px 40px 6px 6px;width:21vw;max-width:110px;padding:1rem 0;font-size:.95rem}
+.count b{display:block;font:2rem Marcellus,serif;color:var(--gold);transition:opacity .25s}
+.bit{position:fixed;top:-20px;width:9px;height:13px;border-radius:80% 0;pointer-events:none;animation:fall linear infinite;z-index:2}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(420deg)}}
+nav{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:.4rem;padding:.5rem .5rem calc(.5rem + env(safe-area-inset-bottom));background:#241713ee}
+nav[hidden]{display:none}
+nav button{min-width:46px;height:46px;border:1px solid var(--gold);border-radius:23px;background:none;color:var(--cream);font-size:1.1rem}
+nav input{width:70px;accent-color:var(--gold)}
+#msg{font-size:.95rem;opacity:.8}
+#cover{position:fixed;inset:0;z-index:8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.25rem;border:0;width:100%;color:var(--cream);font:inherit;cursor:pointer;background:radial-gradient(circle at 50% 30%,#5a382a,var(--dark) 75%)}
+#cover[hidden]{display:none}
+body.locked .line{animation:none;opacity:0}
+.edit{display:none}.editing .edit{display:block;font-size:1rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.line{opacity:1}.steam{stroke-dasharray:none}.bit{display:none}}
+</style>
+</head>
+<body class="locked">
+<button id="cover" type="button">
+<span aria-hidden="true" style="font-size:3rem">☕</span>
+<span class="names">Ganeshan<br>&amp;<br>Annalaxmi</span>
+<span>12 February 2027</span>
+<span class="btn">View our invitation</span>
+<span style="font-size:1rem">Tap anywhere to open</span>
+</button>
+<main>
+<section id="s1" class="in">
+<svg class="scene" viewBox="0 0 300 300" aria-label="Coffee pouring into a cup">
+<path class="steam" d="M150 170C60 115 90 45 150 85C210 45 240 115 150 170"/>
+<path class="pour" d="M262 20Q180 70 160 200"/>
+<g fill="#FFF8ED"><path d="M80 200h150q-5 75-75 75t-75-75"/><ellipse cx="155" cy="282" rx="105" ry="10"/></g>
+<path d="M228 212q45 0 5 38" fill="none" stroke="#FFF8ED" stroke-width="10"/>
+<ellipse cx="155" cy="200" rx="75" ry="11" fill="#5b3220" stroke="#C5A36B" stroke-width="3"/>
+</svg>
+<p class="line" style="animation-delay:.5s">Some beautiful stories begin unexpectedly…</p>
+<p class="line" style="animation-delay:2.5s">Some begin with a smile…</p>
+<p class="line" style="animation-delay:4.5s">And some begin with a shared love for coffee.</p>
+<h2 class="line" style="animation-delay:6.5s">Our story began with a perfect blend.</h2>
+</section>
+
+<section>
+<h1>A Perfect Blend</h1>
+<p>Two hearts. One love. A lifetime of beautiful moments.</p>
+<svg class="scene" viewBox="0 0 300 190" aria-label="Two cups, their steam forming a heart">
+<path class="steam" d="M80 110C80 70 190 60 150 35C120 0 70 55 150 100"/>
+<path class="steam" d="M220 110C220 70 110 60 150 35C180 0 230 55 150 100"/>
+<g fill="#FFF8ED"><path d="M40 120h80q-3 55-40 55t-40-55M180 120h80q-3 55-40 55t-40-55"/></g>
+<g fill="#C5A36B" font-size="13" text-anchor="middle"><text x="80" y="189">Ganeshan</text><text x="220" y="189">Annalaxmi</text></g>
+</svg>
+<p>Just like coffee and mornings…<br>Some things are simply meant to be together.</p>
+<div class="names">Ganeshan<br>&amp;<br>Annalaxmi</div>
+<p>A perfect blend of love, friendship and forever.<br>Friday, 12 February 2027</p>
+</section>
+
+<section>
+<p>Two different journeys…</p>
+<div class="photo"><img id="pic" src="photo.jpg" alt="Ganeshan and Annalaxmi" onerror="this.hidden=true;ph.hidden=false"><p id="ph" hidden>Our photograph<br>coming soon</p></div>
+<p>One beautiful destination.<br>One lifetime together.</p>
+<div class="names">Ganeshan ❤️ Annalaxmi</div>
+<label class="edit">Preview a photo <input type="file" accept="image/*" id="pf"></label>
+</section>
+
+<section class="temple">
+<p>From a love brewed in little moments…<br>To a lifetime blessed by divine grace.</p>
+<svg class="scene" id="gopuram" viewBox="0 0 300 260" aria-label="Temple gopuram at sunrise with brass lamps"><circle cx="150" cy="90" r="80" fill="#e9b765" opacity=".35"/></svg>
+<p>With the blessings of the Almighty and our beloved families,<br>we joyfully invite you to celebrate the wedding of</p>
+<div class="names">Ganeshan &amp; Annalaxmi</div>
+</section>
+
+<section class="cream">
+<h2>With the blessings and love of our families</h2>
+<div class="frame"><h3>Groom’s family</h3><p class="names">Nambirajan<br>&amp;<br>Vanitha</p></div>
+<p aria-hidden="true">🌼 🪔 🌼</p>
+<div class="frame"><h3>Bride’s family</h3><p class="names">Sudalaiyandi<br>&amp;<br>Mahalakshmi</p></div>
+</section>
+
+<section class="temple">
+<p style="font-size:2rem" aria-hidden="true">🔔 🪔 🔔</p>
+<h2>The sacred beginning</h2>
+<p>With divine blessings and the love of our families,<br>we invite you to witness and bless the beginning of our forever.</p>
+<div class="frame"><h3 style="color:var(--gold)">Wedding ceremony</h3><p class="names">Ganeshan &amp; Annalaxmi</p><p>Friday, 12 February 2027<br>9:00 AM – 10:30 AM<br><br>Arulmigu Muppathamman Temple<br>T. Nagar, Chennai</p></div>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arulmigu+Muppathamman+Temple+T+Nagar+Chennai">Get directions to the temple</a>
+</section>
+
+<section class="eve">
+<p style="font-size:2rem" aria-hidden="true">✨ 💐 ✨</p>
+<h2>The celebration continues…</h2>
+<div class="frame"><h3 style="color:var(--gold)">Wedding reception</h3><p>Friday, 12 February 2027<br>6:30 PM – 9:00 PM<br><br>MMR AC Mall<br>Tambaram – Mudichur Road<br>Chennai</p></div>
+<p>An evening filled with love, laughter, delicious food, music and unforgettable memories.</p>
+<h2>Dinner | DJ | Celebrations</h2>
+<p>Come celebrate, dine, dance and make memories with us.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=MMR+AC+Mall+Tambaram+Mudichur+Road">Get directions to the reception</a>
+</section>
+
+<section>
+<h2 id="ct">Counting down to our forever</h2>
+<div class="count" id="count"><div><b>–</b>Days</div><div><b>–</b>Hours</div><div><b>–</b>Minutes</div><div><b>–</b>Seconds</div></div>
+</section>
+
+<section>
+<p>From sharing coffee…<br>To sharing dreams…<br>From little moments…<br>To a lifetime of memories.</p>
+<svg class="scene" viewBox="0 0 300 200" aria-hidden="true"><path class="steam" style="stroke:#C5A36B;stroke-width:4" d="M150 120C50 60 100 -5 150 40C200 -5 250 60 150 120"/><g fill="#FFF8ED"><path d="M70 130h75q-3 55-37 55t-38-55M155 130h75q-3 55-38 55t-37-55"/></g></svg>
+<p>We would be truly delighted to have you with us as we begin this beautiful journey together.</p>
+<div class="names">Ganeshan ❤️ Annalaxmi</div>
+<p>12 February 2027<br>Your presence and blessings mean the world to us.</p>
+<p><em>With love and warm regards,</em><br>The families of Ganeshan &amp; Annalaxmi</p>
+<button class="btn" id="share">Share this invitation</button>
+</section>
+</main>
+
+<nav hidden aria-label="Invitation controls">
+<button id="prev" aria-label="Previous scene">↑</button><button id="next" aria-label="Next scene">↓</button>
+<button id="play" aria-label="Play or pause music">▶</button><button id="mute" aria-label="Mute">🔊</button>
+<input id="vol" type="range" min="0" max="1" step=".05" value=".6" aria-label="Volume">
+<button id="tune" aria-label="Switch soundtrack">♫</button><button id="full" aria-label="Full screen">⛶</button>
+</nav>
+<p id="msg" role="status" style="position:fixed;bottom:76px;left:0;right:0;z-index:6;pointer-events:none;text-shadow:0 1px 4px #000"></p>
+<label class="edit" style="position:fixed;top:8px;left:8px;z-index:9">Test audio <input type="file" accept="audio/*" id="af"></label>
+
+<script>
+const $=id=>document.getElementById(id),S=[...document.querySelectorAll('section')],nav=document.querySelector('nav');
+if(location.search.includes('edit'))document.body.classList.add('editing');
+
+/* Gopuram tiers and lamps */
+let g='';for(let i=0;i<6;i++){const w=200-i*26,y=205-i*28;g+=`<rect x="${150-w/2}" y="${y}" width="${w}" height="24" fill="#3a1c14" stroke="#C5A36B"/>`;for(let x=165-w/2;x<140+w/2;x+=22)g+=`<path d="M${x} ${y+24}v-10q5-9 10 0v10" fill="#C5A36B"/>`}
+g+='<path d="M115 65q35-48 70 0" fill="#C5A36B"/><path d="M135 235v-25q15-20 30 0v25" fill="#e9b765"/>';
+for(const x of[25,275])g+=`<path d="M${x} 250v-60m-18 0h36m-28 60h20" stroke="#C5A36B" stroke-width="5" fill="none"/><ellipse cx="${x}" cy="176" rx="5" ry="10" fill="#ffd36b"/>`;
+$('gopuram').insertAdjacentHTML('beforeend',g);
+
+/* Petals, jasmine and coffee beans */
+for(let i=0;i<16;i++){const b=document.createElement('i');b.className='bit';b.style.cssText=`left:${Math.random()*100}%;background:${['#FFF8ED','#C5A36B','#6b3f26'][i%3]};animation-duration:${9+Math.random()*9}s;animation-delay:-${Math.random()*15}s;opacity:.6`;document.body.append(b)}
+
+let cur=0;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');cur=S.indexOf(e.target)}}),{threshold:.3});
+S.forEach(s=>io.observe(s));
+const go=i=>S[Math.max(0,Math.min(S.length-1,i))].scrollIntoView();
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+
+/* Music: music.mp3 if present, plus an original synthesised melody */
+const au=new Audio();au.loop=true;au.preload='auto';
+let ctx,gain,soft,hasFile=false,useFile=false,playing=false,muted=false,timer,n=0;
+au.oncanplay=()=>hasFile=true;au.src='music.mp3';
+const say=t=>{$('msg').textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>$('msg').textContent='',4000)};
+function setup(){if(ctx)return;ctx=new(window.AudioContext||window.webkitAudioContext)();gain=ctx.createGain();gain.gain.value=0;gain.connect(ctx.destination);ctx.createMediaElementSource(au).connect(gain)}
+function note(){const f=[392,440,523,587,659,587,523,440][n++%8],o=ctx.createOscillator(),e=ctx.createGain(),t=ctx.currentTime;o.type='triangle';o.frequency.value=n%8==1?f/2:f;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(.18,t+.08);e.gain.exponentialRampToValueAtTime(.001,t+2);o.connect(e).connect(gain);o.start(t);o.stop(t+2)}
+const level=()=>{const t=ctx.currentTime;gain.gain.cancelScheduledValues(t);gain.gain.setValueAtTime(gain.gain.value,t);gain.gain.linearRampToValueAtTime(playing&&!muted?+$('vol').value:0,t+1.2)};
+function start(){setup();ctx.resume();playing=true;clearInterval(timer);if(useFile)au.play().catch(()=>{playing=false;$('play').textContent='▶';say('Tap play to start the music')});else{au.pause();timer=setInterval(note,750)}level();$('play').textContent='❚❚'}
+function stop(){playing=false;level();$('play').textContent='▶';clearInterval(timer);setTimeout(()=>{if(!playing)au.pause()},1300)}
+$('play').onclick=()=>playing?stop():start();
+$('mute').onclick=()=>{muted=!muted;$('mute').textContent=muted?'🔇':'🔊';if(ctx)level()};
+$('vol').oninput=()=>ctx&&level();
+$('tune').onclick=()=>{if(!hasFile)return say('No soundtrack file configured. Play uses the built-in melody.');useFile=!useFile;say(useFile?'Our soundtrack':'Built-in melody');start()};
+$('cover').onclick=()=>{$('cover').hidden=true;setTimeout(()=>{if(cur===0)go(1)},9500);document.body.classList.remove('locked');nav.hidden=false;useFile=hasFile;start();if(!hasFile)say('No soundtrack configured. Playing the built-in melody.')};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop()});
+
+$('pf').onchange=e=>{const f=e.target.files[0];if(f){$('pic').src=URL.createObjectURL(f);$('pic').hidden=false;$('ph').hidden=true}};
+$('af').onchange=e=>{const f=e.target.files[0];if(f){au.src=URL.createObjectURL(f);hasFile=useFile=true;say('Audio loaded for this preview. Open the invitation or tap play.')}};
+
+const root=document.documentElement;
+if(!root.requestFullscreen)$('full').hidden=true;
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():root.requestFullscreen();
+$('share').onclick=async()=>{const url=location.href.split('?')[0],text='You are invited to the wedding of Ganeshan & Annalaxmi, 12 February 2027';
+if(navigator.share)try{await navigator.share({title:'A Perfect Blend',text,url})}catch(e){}else window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url))};
+
+/* Countdown to 9:00 AM IST */
+const end=Date.parse('2027-02-12T09:00:00+05:30');
+function tick(){const s=Math.floor((end-Date.now())/1000);if(s<=0){$('ct').textContent='Today, our forever begins.';$('count').hidden=true;return}
+[s/86400,s/3600%24,s/60%60,s%60].forEach((v,i)=>{const b=$('count').children[i].firstChild,t=String(Math.floor(v));if(b.textContent!==t)b.textContent=t})}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
